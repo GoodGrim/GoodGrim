@@ -1,16 +1,25 @@
-## Hi there 👋
+# GoodGrim · Веб-разработчик
 
-<!--
-**GoodGrim/GoodGrim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+У меня четыре года практики в веб-разработке. Пишу интерфейсы на React, разрабатываю серверную часть на Node.js и работаю с PostgreSQL. Автоматизирую процессы в n8n и настраиваю интеграции с amoCRM. Призёр хакатонов.
 
-Here are some ideas to get you started:
+Ищу удалённую позицию junior-разработчика или стажировку.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Командная разработка
+
+В [Run-Weather](https://github.com/RussianFrost/Run-Weather) сделал страницу профиля и календарь для выбора дат тренировок на React, TypeScript и Material UI. В [принятом pull request № 3](https://github.com/RussianFrost/Run-Weather/pull/3) можно посмотреть изменения в компонентах и маршрутах.
+
+## Проекты
+
+### [Deskflow — система обработки заявок](https://github.com/GoodGrim/deskflow)
+
+Приложение на React и TypeScript. Найдите заявку по номеру, смените ответственного и закройте обращение. После обновления страницы можно проверить историю изменений и счётчик просроченных заявок. В репозитории есть автономная HTML-версия, модульные тесты и сценарии Playwright.
+
+### [Run Window — выбор времени для пробежки](https://github.com/GoodGrim/run-window)
+
+Приложение помогает выбрать время тренировки по погоде. Сравните прогноз по часам и проверьте, как приложение работает на локальных демоданных при недоступности API.
+
+Deskflow и Run Window — демонстрационные проекты, подготовленные с помощью ИИ.
+
+### [Вольт — каталог техники](https://github.com/GoodGrim/volt-catalog)
+
+Учебный проект на HTML, CSS и JavaScript. Выберите категорию и максимальную цену, добавьте две модели в сравнение и оставьте только различия. После перезагрузки страницы список сравнения сохранится в `localStorage`.
