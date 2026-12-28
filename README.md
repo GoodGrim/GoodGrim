@@ -1,25 +1,25 @@
-# GoodGrim · Веб-разработчик
+# GoodGrim · Web Developer
 
-У меня четыре года практики в веб-разработке. Пишу интерфейсы на React, разрабатываю серверную часть на Node.js и работаю с PostgreSQL. Автоматизирую процессы в n8n и настраиваю интеграции с amoCRM. Призёр хакатонов.
+**I'm looking for a remote junior developer role or internship.**
 
-Ищу удалённую позицию junior-разработчика или стажировку.
+I have four years of hands-on experience in web development. I use JavaScript and React to build interfaces, Node.js for backend services, and PostgreSQL for data storage. I also automate workflows with n8n and build integrations with amoCRM. I've won prizes at hackathons.
 
-## Командная разработка
+## Team contribution
 
-В [Run-Weather](https://github.com/RussianFrost/Run-Weather) сделал страницу профиля и календарь для выбора дат тренировок на React, TypeScript и Material UI. В [принятом pull request № 3](https://github.com/RussianFrost/Run-Weather/pull/3) можно посмотреть изменения в компонентах и маршрутах.
+In [Run-Weather](https://github.com/RussianFrost/Run-Weather), I built the user profile page and a calendar for selecting training dates with React, TypeScript, and Material UI. [Merged pull request #3](https://github.com/RussianFrost/Run-Weather/pull/3) shows the components and routing changes.
 
-## Проекты
+## Portfolio projects
 
-### [Deskflow — система обработки заявок](https://github.com/GoodGrim/deskflow)
+The apps below have Russian-language interfaces. I built Deskflow and Run Window as demos with AI assistance.
 
-Приложение на React и TypeScript. Найдите заявку по номеру, смените ответственного и закройте обращение. После обновления страницы можно проверить историю изменений и счётчик просроченных заявок. В репозитории есть автономная HTML-версия, модульные тесты и сценарии Playwright.
+### [Deskflow](https://github.com/GoodGrim/deskflow) · Support ticket queue
 
-### [Run Window — выбор времени для пробежки](https://github.com/GoodGrim/run-window)
+A React and TypeScript app for assigning tickets, tracking deadlines, and reviewing changes. Try resolving ticket #1042, then reload the page to check its history and the overdue count. The repository includes a standalone HTML demo, unit tests, and Playwright tests.
 
-Приложение помогает выбрать время тренировки по погоде. Сравните прогноз по часам и проверьте, как приложение работает на локальных демоданных при недоступности API.
+### [Run Window](https://github.com/GoodGrim/run-window) · Running weather planner
 
-Deskflow и Run Window — демонстрационные проекты, подготовленные с помощью ИИ.
+Compare hourly forecasts to find a good time for a run. You can also switch to offline demo mode to explore sample forecasts for three cities.
 
-### [Вольт — каталог техники](https://github.com/GoodGrim/volt-catalog)
+### [Volt](https://github.com/GoodGrim/volt-catalog) · Electronics catalog
 
-Учебный проект на HTML, CSS и JavaScript. Выберите категорию и максимальную цену, добавьте две модели в сравнение и оставьте только различия. После перезагрузки страницы список сравнения сохранится в `localStorage`.
+A learning project built with HTML, CSS, and JavaScript. Filter devices by category and price, compare two models, and show only the differences. The comparison list persists across reloads using `localStorage`.
