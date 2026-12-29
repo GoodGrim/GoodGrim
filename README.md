@@ -10,6 +10,18 @@ In [Run-Weather](https://github.com/RussianFrost/Run-Weather), I built the user 
 
 ## Portfolio projects
 
+I built these two demos with AI assistance. Both have English-language interfaces.
+
+### [Rowcheck](https://github.com/GoodGrim/rowcheck) · Inventory CSV validator
+
+Check inventory CSV files locally. Rowcheck flags missing values, invalid numbers, and duplicates by row so you can review issues and export only valid records.
+
+### [Test Trail](https://github.com/GoodGrim/test-trail) · Manual QA
+
+Organize test cases, record notes about defects, and export a Markdown report of your test run.
+
+---
+
 The apps below have Russian-language interfaces. I built Deskflow and Run Window as demos with AI assistance.
 
 ### [Deskflow](https://github.com/GoodGrim/deskflow) · Support ticket queue
