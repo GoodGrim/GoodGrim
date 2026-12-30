@@ -10,7 +10,15 @@ In [Run-Weather](https://github.com/RussianFrost/Run-Weather), I built the user 
 
 ## Portfolio projects
 
-I built these two demos with AI assistance. Both have English-language interfaces.
+These four demos have English interfaces and were built with AI assistance. Each includes a standalone HTML file you can open offline.
+
+### [Payload Lens](https://github.com/GoodGrim/payload-lens) · JSON response comparison
+
+Compare two API responses, filter by field path or change type, and export the results as Markdown. Try the Type filter to see why a string and a number can look alike.
+
+### [Shift Weave](https://github.com/GoodGrim/shift-weave) · Daily staffing planner
+
+See where a service desk is short of staff. Fill three gaps in the sample schedule to take coverage from 75% to 100%, then export the updated plan.
 
 ### [Rowcheck](https://github.com/GoodGrim/rowcheck) · Inventory CSV validator
 
@@ -35,3 +43,4 @@ Compare hourly forecasts to find a good time for a run. You can also switch to o
 ### [Volt](https://github.com/GoodGrim/volt-catalog) · Electronics catalog
 
 A learning project built with HTML, CSS, and JavaScript. Filter devices by category and price, compare two models, and show only the differences. The comparison list persists across reloads using `localStorage`.
+
