@@ -10,7 +10,15 @@ In [Run-Weather](https://github.com/RussianFrost/Run-Weather), I built the user 
 
 ## Portfolio projects
 
-These four demos have English interfaces and were built with AI assistance. Each includes a standalone HTML file you can open offline.
+These six demos have English interfaces and were built with AI assistance. Each includes a standalone HTML file you can open offline.
+
+### [Contrast Bench](https://github.com/GoodGrim/contrast-bench) · Color contrast checker
+
+Check text against its background, preview the pair in a sample interface, and adjust the foreground to meet a contrast target. Export a report for a design review.
+
+### [Release Scribe](https://github.com/GoodGrim/release-scribe) · Release notes from commits
+
+Turn commit titles into a Markdown changelog. Review unexpected lines, fix or exclude them, and check breaking changes before sharing the notes.
 
 ### [Payload Lens](https://github.com/GoodGrim/payload-lens) · JSON response comparison
 
@@ -43,4 +51,3 @@ Compare hourly forecasts to find a good time for a run. You can also switch to o
 ### [Volt](https://github.com/GoodGrim/volt-catalog) · Electronics catalog
 
 A learning project built with HTML, CSS, and JavaScript. Filter devices by category and price, compare two models, and show only the differences. The comparison list persists across reloads using `localStorage`.
-
