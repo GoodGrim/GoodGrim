@@ -10,7 +10,15 @@ In [Run-Weather](https://github.com/RussianFrost/Run-Weather), I built the user 
 
 ## Portfolio projects
 
-These six demos have English interfaces and were built with AI assistance. Each includes a standalone HTML file you can open offline.
+These eight demos have English interfaces and were built with AI assistance. Each includes a standalone HTML file you can open offline.
+
+### [Funnel Scope](https://github.com/GoodGrim/funnel-scope) · Checkout funnel analysis
+
+Explore where shoppers leave a checkout flow. Edit the counts for each step, compare conversion rates, and export a report.
+
+### [Spec Grid](https://github.com/GoodGrim/spec-grid) · Test matrix generator
+
+Build a set of test cases from options such as browsers and payment methods. Exclude incompatible pairs and download the remaining combinations as a CSV file.
 
 ### [Contrast Bench](https://github.com/GoodGrim/contrast-bench) · Color contrast checker
 
